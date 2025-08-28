@@ -1,37 +1,293 @@
 <!DOCTYPE html>
 <html lang="es">
 
+<head>
+  <meta charset="UTF-8" />
+  <title>TercerProyecto</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+
 <body>
+  <!-- Encabezado -->
+  <header class="header_menu">
+    <nav>
+      <ul class="ul_lista">
+        <li>Inicio</li>
+        <li>Empresa</li>
+        <li>Soporte</li>
+        <li>Quienes Somos</li>
+      </ul>
+    </nav>
+  </header>
 
-    <head>
-        <meta charset="UTF-8">
-        <title>TercerProyecto</title>
-        <link rel="stylesheet" href="./index.css">
-    </head>
+  <!-- MAIN: el contenido principal de la página, solo debe haber uno -->
+  <main class="main_inicio">
+    <h1>Manual de Etiquetas HTML Principales</h1>
+    <p>
+      Este documento explica las etiquetas más usadas en HTML, con ejemplos
+      para cada una.
+    </p>
+
+    <!-- SECTION: agrupa contenido por temas (Inicio, Servicios, Artículos, etc.) -->
+    <section id="main_seccion">
+      <h2>Bienvenido</h2>
+      <p>Texto de bienvenida a mi sitio.</p>
+    </section>
+
+    <h1>📘 Manual Básico de HTML & CSS</h1>
+
+    <!-- ESTRUCTURA PRINCIPAL -->
+    <section>
+      <h2>1. Estructura básica de HTML</h2>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Título de la página&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hola mundo&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    </section>
+
+    <!-- ETIQUETAS PRINCIPALES -->
+    <section>
+      <h2>2. Etiquetas principales de HTML</h2>
+
+      <article>
+        <h3>&lt;header&gt;</h3>
+        <p>Encabezado de la página o sección.</p>
+        <pre>
+&lt;header&gt;
+  &lt;h1&gt;Mi Sitio Web&lt;/h1&gt;
+&lt;/header&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;body&gt;</h3>
+        <p>Contenido principal visible.</p>
+        <pre>
+&lt;body&gt;
+  &lt;p&gt;Texto de ejemplo&lt;/p&gt;
+&lt;/body&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;main&gt;</h3>
+        <p>Define el contenido central del sitio.</p>
+        <pre>
+&lt;main&gt;
+  &lt;h2&gt;Artículo principal&lt;/h2&gt;
+  &lt;p&gt;Contenido aquí...&lt;/p&gt;
+&lt;/main&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;section&gt;</h3>
+        <p>Se usa para dividir en bloques temáticos.</p>
+        <pre>
+&lt;section&gt;
+  &lt;h2&gt;Noticias&lt;/h2&gt;
+  &lt;p&gt;Texto de noticias&lt;/p&gt;
+&lt;/section&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;article&gt;</h3>
+        <p>Contenido independiente (post, artículo, etc.).</p>
+        <pre>
+&lt;article&gt;
+  &lt;h2&gt;Post 1&lt;/h2&gt;
+  &lt;p&gt;Texto del post&lt;/p&gt;
+&lt;/article&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;nav&gt;</h3>
+        <p>Menú de navegación.</p>
+        <pre>
+&lt;nav&gt;
+  &lt;a href="#"&gt;Inicio&lt;/a&gt; |
+  &lt;a href="#"&gt;Contacto&lt;/a&gt;
+&lt;/nav&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;aside&gt;</h3>
+        <p>Contenido lateral o complementario.</p>
+        <pre>
+&lt;aside&gt;
+  &lt;h3&gt;Publicidad&lt;/h3&gt;
+&lt;/aside&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;div&gt;</h3>
+        <p>Contenedor genérico sin significado semántico.</p>
+        <pre>
+&lt;div&gt;Soy un bloque&lt;/div&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;p&gt;</h3>
+        <p>Define un párrafo de texto.</p>
+        <pre>
+&lt;p&gt;Este es un párrafo.&lt;/p&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;h1&gt; ... &lt;h6&gt;</h3>
+        <p>Encabezados de mayor (&lt;h1&gt;) a menor (&lt;h6&gt;) importancia.</p>
+        <pre>
+&lt;h1&gt;Título principal&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+      </pre>
+      </article>
+
+      <article>
+        <h3>&lt;pre&gt;</h3>
+        <p>Muestra texto con formato tal cual (respetando espacios y saltos).</p>
+        <pre>
+&lt;pre&gt;
+Texto    con     espacios
+  y saltos
+&lt;/pre&gt;
+      </pre>
+      </article>
+    </section>
+
+    <!-- ATRIBUTOS -->
+    <section>
+      <h2>3. Atributos de HTML</h2>
+      <pre>
+&lt;p id="parrafo1" class="texto" style="color:red;" title="mensaje"&gt;
+  Ejemplo de atributos
+&lt;/p&gt;
+    </pre>
+      <ul>
+        <li><b>id</b>: identificador único.</li>
+        <li><b>class</b>: asigna clases para aplicar estilos.</li>
+        <li><b>style</b>: permite CSS en línea.</li>
+        <li><b>title</b>: texto que aparece al pasar el mouse.</li>
+        <li><b>src</b>: fuente de imagen.</li>
+        <li><b>href</b>: enlace de un link.</li>
+      </ul>
+    </section>
+
+    <!-- CSS BÁSICO -->
+    <section>
+      <h2>4. CSS: Estilos básicos</h2>
+      <pre>
+color: red;              /* Color del texto */
+background: yellow;      /* Fondo */
+font-size: 20px;         /* Tamaño del texto */
+font-weight: bold;       /* Negrita */
+text-align: center;      /* Alineación */
+padding: 10px;           /* Espacio interno */
+margin: 20px;            /* Espacio externo */
+border: 1px solid black; /* Borde */
+    </pre>
+    </section>
+
+    <!-- FLEXBOX -->
+    <section>
+      <h2>5. CSS Flexbox</h2>
+
+      <article>
+        <h3>display</h3>
+        <pre>
+display: block;        /* Ocupa todo el ancho */
+display: inline;       /* En línea */
+display: inline-block; /* En línea pero con dimensiones */
+display: flex;         /* Activa flexbox */
+display: grid;         /* Activa grid */
+      </pre>
+      </article>
+
+      <article>
+        <h3>flex-direction</h3>
+        <p>Define la dirección de los elementos.</p>
+        <pre>
+flex-direction: row;        /* en fila */
+flex-direction: column;     /* en columna */
+flex-direction: row-reverse;/* fila invertida */
+      </pre>
+      </article>
+
+      <article>
+        <h3>justify-content</h3>
+        <p>Alineación horizontal (eje principal).</p>
+        <pre>
+justify-content: flex-start;   /* izquierda */
+justify-content: flex-end;     /* derecha */
+justify-content: center;       /* centro */
+justify-content: space-between;/* espacio entre */
+justify-content: space-around; /* espacio alrededor */
+justify-content: space-evenly; /* espacio igual */
+      </pre>
+      </article>
+
+      <article>
+        <h3>align-items</h3>
+        <p>Alineación vertical (eje cruzado).</p>
+        <pre>
+align-items: flex-start; /* arriba */
+align-items: flex-end;   /* abajo */
+align-items: center;     /* centrado */
+align-items: stretch;    /* estirado */
+align-items: baseline;   /* según línea base */
+      </pre>
+      </article>
+
+<article>
+      <h3>Ejemplo de menú con flex</h3>
+      <pre>
+&lt;div class="menu"&gt;
+  &lt;div&gt;🏠 Inicio&lt;/div&gt;
+  &lt;div&gt;📂 Proyectos&lt;/div&gt;
+  &lt;div&gt;📞 Contacto&lt;/div&gt;
+&lt;/div&gt;
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: white;
+  padding: 10px;
+}
+      </pre>
+   
+<div class="menu">
+  <ul>
+    <li>🏠 Inicio</li>
+   <li>📂 Proyectos></li>
+    <li>📞 Contacto</li>
+    </ul>
+</div>
+
+   </article> 
+
+    </section>
 
 
 
 
+  </main>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <!-- Pie De Pagina -->
+  <footer></footer>
 </body>
 
 </html>
